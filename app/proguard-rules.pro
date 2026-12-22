@@ -30,3 +30,8 @@
 -dontwarn okhttp3.**
 -dontwarn okio.**
 
+
+# Interfaz JavaScript del WebView de vista previa HTML
+-keepclassmembers class * {
+    @android.webkit.JavascriptInterface <methods>;
+}
