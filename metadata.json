@@ -1,0 +1,6 @@
+{
+  "name": "wdnotes",
+  "description": "Notas con Markdown, vista previa interactiva y sincronización bidireccional WebDAV con detección de conflictos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

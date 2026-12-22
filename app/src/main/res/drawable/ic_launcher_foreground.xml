@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="21"
+        android:translateY="21"
+        android:scaleX="1.375"
+        android:scaleY="1.375">
+        <!-- Main Note body -->
+        <path
+            android:fillColor="#2F88FF"
+            android:strokeColor="#0B132B"
+            android:strokeWidth="3"
+            android:strokeLineJoin="round"
+            android:pathData="M8,6 C8,4.89543 8.89543,4 10,4 H30 L40,14 V42 C40,43.1046 39.1046,44 38,44 H10 C8.89543,44 8,43.1046 8,42 Z" />
+        <!-- Fold corner accent -->
+        <path
+            android:fillColor="#60A5FA"
+            android:strokeColor="#0B132B"
+            android:strokeWidth="2.5"
+            android:strokeLineJoin="round"
+            android:pathData="M30,4 V14 H40 Z" />
+        <!-- Note text lines -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:pathData="M16,20 H32" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:pathData="M16,28 H32" />
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:pathData="M16,35 H25" />
+    </group>
+</vector>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 108 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Centered within 108x108 with 66x66 bounding box (offset ~21, 21) -->
+  <g transform="translate(21, 15) scale(1.333)">
+    <path d="M8 6C8 4.89543 8.89543 4 10 4H30L40 14V42C40 43.1046 39.1046 44 38 44H10C8.89543 44 8 43.1046 8 42V6Z" fill="#2F88FF" stroke="#0B132B" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Fold triangle -->
+    <path d="M30 4V14H40" fill="#60A5FA" stroke="#0B132B" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Note lines -->
+    <path d="M16 22H32" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 29H32" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 36H26" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
